@@ -1,6 +1,6 @@
 //Array
 const listaDeLotes = []
-const VALOR_METRO_QUADRADO = 550.00 ; // Corrigido para maiúsculas
+const VALOR_METRO_QUADRADO = 550.00 ; 
 
 const formLote = document.getElementById('formLote'); 
 const listaLotesBody = document.getElementById('listaLotesBody');
