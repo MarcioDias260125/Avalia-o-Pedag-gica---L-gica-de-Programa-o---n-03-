@@ -2,7 +2,7 @@
 const listaDeLotes = []
 const VALOR_METRO_QUADRADO = 550.00 ; // Corrigido para maiúsculas
 
-const formLote = document.getElementById('fomrLote'); 
+const formLote = document.getElementById('formLote'); 
 const listaLotesBody = document.getElementById('listaLotesBody');
 
 function calcularArea(comprimento, largura) {
@@ -41,7 +41,6 @@ function atualizarTabela() {
     }
 }
 
-// O escopo da função foi corrigido aqui para abraçar todo o cálculo e inserção
 formLote.addEventListener('submit', function(event) {
     event.preventDefault(); 
 
@@ -54,12 +53,12 @@ formLote.addEventListener('submit', function(event) {
         return;
     }
 
-    const area = calcularArea(comprimento, largura);
-    const valorBase = area * VALOR_METRO_QUADRADO;
-    const valorAdicional = calcularAdicional(valorBase);
+const area = calcularArea(comprimento, largura);
+const valorBase = area * VALOR_METRO_QUADRADO;
+const valorAdicional = calcularAdicional(valorBase);
 
-    // Salva o novo lote no array
-    const novoLote = {
+
+const novoLote = {
         descricao,
         comprimento,
         largura,
@@ -69,7 +68,7 @@ formLote.addEventListener('submit', function(event) {
     };
     listaDeLotes.push(novoLote);
 
-    // Atualiza a tela e limpa os campos
-    atualizarTabela();
-    formLote.reset();
+   
+atualizarTabela();
+formLote.reset();
 });
